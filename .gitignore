@@ -1,0 +1,42 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.userosscache
+*.sln.docstates
+
+## Сборка
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.log
+*.tlog
+*.obj
+*.exp
+*.lib
+*.sbr
+*.bsc
+*.idb
+*.pch
+*.res
+*.aps
+
+## Кэш IntelliTrace
+*.iTrace
+
+## Файлы Visual Studio Code (если есть)
+.vscode/
+
+## Временные файлы ОС
+Thumbs.db
+Desktop.ini
